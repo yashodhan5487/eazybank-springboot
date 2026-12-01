@@ -1,0 +1,9 @@
+**/target/
+**/build/
+**/jib-cache/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.log
+.env
